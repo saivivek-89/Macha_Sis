@@ -163,67 +163,27 @@
     justify-content: center;
     padding: 80px 24px;
     background: linear-gradient(160deg, #02051a 0%, #060d2e 40%, #080418 70%, #02051a 100%);
-
   }
   .hero-content { text-align: center; max-width: 800px; z-index: 2; }
-  .hero-eyebrow { font-family: 'Cinzel', serif; font-size: 0.7rem; letter-spacing: 0.35em; color: var(--gold); text-transform: uppercase; }
+  .hero-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
   .hero-names {
-  font-family: 'Josefin Sans', sans-serif;
-  font-size: clamp(1.8rem, 6.5vw, 3.2rem);
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  line-height: 1.2;
-}
-.hero-names .groom,
-.hero-names .bride {
-  display: block;
-  background: linear-gradient(180deg,
-    #ffffff 0%, #dce9ff 25%, #7b9fff 55%, #c8d8ff 80%, #ffffff 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  filter: drop-shadow(0 0 18px rgba(120,160,255,0.65))
-          drop-shadow(0 0 40px rgba(100,140,255,0.3));
-  text-align: center;
-}
-.hero-names em {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-weight: 300;
-  font-size: 0.45em;
-  letter-spacing: 0.2em;
-  -webkit-text-fill-color: #a8c4ff;
-  color: #a8c4ff;
-  opacity: 0.85;
-  margin: 10px 0;
-  filter: none;
-}
-.hero-names em::before,
-.hero-names em::after {
-  content: '';
-  flex: 1;
-  max-width: 80px;
-  height: 0.5px;
-  background: linear-gradient(90deg, transparent, #7b9fff);
-}
-.hero-names em::after {
-  background: linear-gradient(90deg, #7b9fff, transparent);
-}
-
-  /* Date styled exactly like the names */
-  .hero-date {
     font-family: 'Josefin Sans', sans-serif;
-    font-size: clamp(1rem, 3.5vw, 1.5rem);
+    font-size: clamp(1.8rem, 6.5vw, 3.2rem);
     font-weight: 700;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    line-height: 1.4;
-    margin-top: 18px;
+    line-height: 1.2;
+  }
+  .hero-names .groom,
+  .hero-names .bride {
+    display: block;
     background: linear-gradient(180deg,
       #ffffff 0%, #dce9ff 25%, #7b9fff 55%, #c8d8ff 80%, #ffffff 100%);
     -webkit-background-clip: text;
@@ -233,8 +193,66 @@
             drop-shadow(0 0 40px rgba(100,140,255,0.3));
     text-align: center;
   }
+  .hero-names em {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 0.45em;
+    letter-spacing: 0.2em;
+    -webkit-text-fill-color: #a8c4ff;
+    color: #a8c4ff;
+    opacity: 0.85;
+    margin: 10px 0;
+    filter: none;
+  }
+  .hero-names em::before,
+  .hero-names em::after {
+    content: '';
+    flex: 1;
+    max-width: 80px;
+    height: 0.5px;
+    background: linear-gradient(90deg, transparent, #7b9fff);
+  }
+  .hero-names em::after {
+    background: linear-gradient(90deg, #7b9fff, transparent);
+  }
 
-  .cute-line { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: #fff0c0; margin-top: 20px; font-style: italic; text-shadow: 0 0 8px rgba(0,0,0,0.5); background: rgba(0,0,0,0.4); display: inline-block; padding: 8px 24px; border-radius: 60px; backdrop-filter: blur(6px); border: 1px solid rgba(245,200,66,0.4); }
+  .cute-line {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    color: #fff0c0;
+    margin-top: 20px;
+    font-style: italic;
+    text-shadow: 0 0 8px rgba(0,0,0,0.5);
+    background: rgba(0,0,0,0.4);
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 60px;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(245,200,66,0.4);
+  }
+
+  .hero-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 0.08em;
+    margin-top: 14px;
+    color: #ffd966;
+    text-shadow: 0 0 8px rgba(0,0,0,0.5);
+    background: rgba(0,0,0,0.4);
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 60px;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(245,200,66,0.4);
+    text-align: center;
+  }
 
   .countdown-wrap { display: flex; gap: clamp(12px, 4vw, 24px); justify-content: center; margin-top: 38px; flex-wrap: wrap; }
   .count-box { background: rgba(10,3,20,0.6); backdrop-filter: blur(4px); padding: 8px 16px; border-radius: 32px; border: 0.5px solid rgba(245,200,66,0.5); min-width: 70px; text-align: center; }
@@ -343,8 +361,8 @@
         <em>♡ weds ♡</em>
         <span class="bride">S. Keerthana</span>
       </h1>
-      <p class="hero-date" id="heroDate">Wednesday, 9th February 2027 · 7:00 PM Onwards</p>
       <div class="cute-line">💖 “Together with hearts filled with joy, our forever begins.” 💖</div>
+      <p class="hero-date" id="heroDate">Tuesday, 9th February 2027 · 7:00 PM onwards</p>
       <div class="ornament"><div class="ornament-diamond"></div></div>
       <div class="countdown-wrap" id="countdownArea">
         <div class="count-box"><span class="count-num" id="days">00</span><span class="count-label">Days</span></div>
@@ -361,8 +379,8 @@
     <h2 class="section-heading">Moments We Cherish</h2>
     <div class="ornament"><div class="ornament-diamond"></div></div>
     <div class="gallery-grid">
-      <div class="gallery-item"><img id="img1" alt="memory" src="./DSC03985.JPG"></div>
-      <div class="gallery-item"><img id="img2" alt="memory" src="./DSC04072.JPG"></div>
+      <div class="gallery-item"><img id="img1" alt="memory" src="./lv_0_20261218235220.jpg.jpeg"></div>
+      <div class="gallery-item"><img id="img2" alt="memory" src="./lv_0_20261218235500.jpg.jpeg"></div>
       <div class="gallery-item"><img id="img3" alt="memory" src="./DSC04287.JPG"></div>
     </div>
   </div>
@@ -374,7 +392,7 @@
       <div class="ornament"><div class="ornament-diamond"></div></div>
       <div class="video-wrap">
         <video controls autoplay loop muted playsinline style="width:100%; max-height:70vh; border-radius:28px;">
-          <source src="https://github.com/saivivek-89/bhaskar_pujitha_wed/raw/refs/heads/main/vn20260427-141831_61e7lpxc.mp4" type="video/mp4">
+          <source src="lv_0_macha.mp4" type="video/mp4">
         </video>
       </div>
     </div>
@@ -439,8 +457,8 @@
   // ========== DATA ==========
   const weddingData = {
     events: [
-      { name: "🎉 Reception", dateTime: "Tuesday, 9 February 2027 · 7:00 p.m. onwards", emoji: "🥂🌙" },
-      { name: "💍 Wedding Ceremony", dateTime: "Wednesday, 10 February 2027 · 9:00 a.m. to 10:30 a.m.", emoji: "💍✨" }
+      { name: "💍 Reception", dateTime: "Tuesday, 9 February 2027 · 7:00 p.m. onwards", emoji: "💍" },
+      { name: " ✨ Wedding Ceremony", dateTime: "Wednesday, 10 February 2027 · 9:00 a.m. to 10:30 a.m.", emoji: "✨" }
     ],
     venues: [
       { name: "📍 Wedding & Reception Venue", desc: "Siva Sakthi Thirumana Mandapam", address: "Irmpuliyur, Tambaram, Chennai – 600 045", lat: 12.9249, lng: 80.1000 }
@@ -448,7 +466,7 @@
   };
 
   // Set dates
-  document.getElementById("heroDate").innerHTML = "Wednesday, 10th February 2027 · 9:00 AM – 10:30 AM";
+  document.getElementById("heroDate").innerHTML = "Tuesday, 9th February 2027 · 7:00 PM onwards";
   document.getElementById("footerDate").innerHTML = "RECEPTION: TUESDAY, 9TH FEBRUARY 2027 · 7:00 PM ONWARDS";
 
   // Render Events
@@ -573,7 +591,7 @@
   
   // ========== WHATSAPP SHARE ==========
   const shareBtn = document.getElementById("whatsappShareBtn");
-  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n🎉 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n💍 *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, Irmpuliyur, Tambaram, Chennai – 600 045\n\nJoin us to celebrate love! 💕\n\nRSVP: 73389 74432 / 90032 08262`;
+  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n💍 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n👰🤵 *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, Irmpuliyur, Tambaram, Chennai – 600 045\n\nJoin us to celebrate love! 💕\n\nRSVP: 73389 74432 / 90032 08262`;
   shareBtn.addEventListener("click", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(shareMessage)}`, '_blank');
   });
