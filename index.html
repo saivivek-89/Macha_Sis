@@ -350,7 +350,7 @@
 <div id="mainContent" class="main-wedding-content">
   <!-- LOCAL AUDIO -->
   <audio id="bgMusic" loop preload="auto" crossorigin="anonymous">
-    <source src="WhatsApp Audio 2026-12-19 at 12.31.25 AM.mpeg" type="audio/mpeg">
+    <source src="WhatsApp Audio 2026-12-19 at 12.21.23 AM.mpeg" type="audio/mpeg">
   </audio>
 
   <section class="hero">
@@ -461,7 +461,12 @@
       { name: " ✨ Wedding Ceremony", dateTime: "Wednesday, 10 February 2027 · 9:00 a.m. to 10:30 a.m.", emoji: "✨" }
     ],
     venues: [
-      { name: "📍 Wedding & Reception Venue", desc: "Siva Sakthi Thirumana Mandapam", address: "Irmpuliyur, Tambaram, Chennai – 600 045", mapLink: "https://maps.app.goo.gl/NwPERtvFHZfCVLkg7?g_st=aw" }
+      {
+        name: "📍 Wedding & Reception Venue",
+        desc: "Siva Sakthi Thirumana Mandapam",
+        address: "36, Grand Southern Trunk Rd, West Tambaram, Irumbuliyur, Tambaram, Tamil Nadu 600045",
+        mapLink: "https://maps.app.goo.gl/NwPERtvFHZfCVLkg7?g_st=aw"
+      }
     ]
   };
 
@@ -477,10 +482,11 @@
     eventsContainer.appendChild(div);
   });
 
-  // Render Venues with Google Maps (exact link)
+  // Render Venues with Google Maps (exact venue address)
   const venuesContainer = document.getElementById("venuesContainer");
   weddingData.venues.forEach((venue) => {
-    const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(venue.address)}&output=embed`;
+    const embedQuery = encodeURIComponent("Siva Sakthi Thirumana Mandapam, 36, Grand Southern Trunk Rd, West Tambaram, Irumbuliyur, Tambaram, Tamil Nadu 600045");
+    const mapsEmbedUrl = `https://www.google.com/maps?q=${embedQuery}&z=16&output=embed`;
     const card = document.createElement("div"); card.className = "venue-card reveal";
     card.innerHTML = `
       <h3>📍 ${venue.name}</h3>
@@ -591,7 +597,7 @@
   
   // ========== WHATSAPP SHARE ==========
   const shareBtn = document.getElementById("whatsappShareBtn");
-  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n💍 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n✨ *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, Irmpuliyur, Tambaram, Chennai – 600 045\n🗺️ Location: https://maps.app.goo.gl/NwPERtvFHZfCVLkg7?g_st=aw\n\nJoin us to celebrate love! 💕\n\nRSVP: 7338974432 / 9003208262`;
+  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n💍 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n✨ *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, 36, Grand Southern Trunk Rd, West Tambaram, Irumbuliyur, Tambaram, Tamil Nadu 600045\n🗺️ Location: https://maps.app.goo.gl/NwPERtvFHZfCVLkg7?g_st=aw\n\nJoin us to celebrate love! 💕\n\nRSVP: 7338974432 / 9003208262`;
   shareBtn.addEventListener("click", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(shareMessage)}`, '_blank');
   });
