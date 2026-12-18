@@ -348,9 +348,9 @@
 
 <!-- MAIN WEDDING WEBSITE -->
 <div id="mainContent" class="main-wedding-content">
-  <!-- YOUR GITHUB MUSIC - DIRECT RAW URL -->
+  <!-- LOCAL AUDIO -->
   <audio id="bgMusic" loop preload="auto" crossorigin="anonymous">
-    <source src="https://raw.githubusercontent.com/saivivek-89/bhaskar_pujitha_wed/main/Wedding%20card%20video%20-%20invitation%20card%20video%20-%20pelli%20subhalekha%20video%20invitation%20%23weddinginvites.mp3" type="audio/mpeg">
+    <source src="WhatsApp Audio 2026-12-19 at 12.21.23 AM.mpeg" type="audio/mpeg">
   </audio>
 
   <section class="hero">
@@ -461,7 +461,7 @@
       { name: " ✨ Wedding Ceremony", dateTime: "Wednesday, 10 February 2027 · 9:00 a.m. to 10:30 a.m.", emoji: "✨" }
     ],
     venues: [
-      { name: "📍 Wedding & Reception Venue", desc: "Siva Sakthi Thirumana Mandapam", address: "Irmpuliyur, Tambaram, Chennai – 600 045", lat: 12.9249, lng: 80.1000 }
+      { name: "📍 Wedding & Reception Venue", desc: "Siva Sakthi Thirumana Mandapam", address: "Irmpuliyur, Tambaram, Chennai – 600 045", mapLink: "https://maps.app.goo.gl/NwPERtvFHZfCVLkg7?g_st=aw" }
     ]
   };
 
@@ -477,17 +477,17 @@
     eventsContainer.appendChild(div);
   });
 
-  // Render Venues with Google Maps
+  // Render Venues with Google Maps (exact link)
   const venuesContainer = document.getElementById("venuesContainer");
   weddingData.venues.forEach((venue) => {
-    const mapsEmbedUrl = `https://www.google.com/maps?q=${venue.lat},${venue.lng}&output=embed`;
+    const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(venue.address)}&output=embed`;
     const card = document.createElement("div"); card.className = "venue-card reveal";
     card.innerHTML = `
       <h3>📍 ${venue.name}</h3>
       <p><strong>${venue.desc}</strong></p>
       <p>${venue.address}</p>
       <iframe width="100%" height="200" style="border-radius:20px; margin-top:12px; border:1px solid #f5c84266;" frameborder="0" src="${mapsEmbedUrl}" allowfullscreen></iframe>
-      <a href="https://www.google.com/maps/dir/?api=1&destination=${venue.lat},${venue.lng}" target="_blank" class="map-link">🗺️ Get Directions →</a>
+      <a href="${venue.mapLink}" target="_blank" class="map-link">🗺️ Get Directions →</a>
     `;
     venuesContainer.appendChild(card);
   });
@@ -564,7 +564,7 @@
     splashDiv.style.opacity = "0";
     setTimeout(() => { splashDiv.style.display = "none"; }, 900);
     
-    // Play music from GitHub
+    // Play music
     bgMusic.play().then(() => {
       musicPlaying = true;
       musicControl.innerHTML = "♫ Pause Music";
@@ -591,7 +591,7 @@
   
   // ========== WHATSAPP SHARE ==========
   const shareBtn = document.getElementById("whatsappShareBtn");
-  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n💍 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n👰🤵 *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, Irmpuliyur, Tambaram, Chennai – 600 045\n\nJoin us to celebrate love! 💕\n\nRSVP: 73389 74432 / 90032 08262`;
+  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n💍 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n✨ *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, Irmpuliyur, Tambaram, Chennai – 600 045\n🗺️ Location: https://maps.app.goo.gl/NwPERtvFHZfCVLkg7?g_st=aw\n\nJoin us to celebrate love! 💕\n\nRSVP: 7338974432 / 9003208262`;
   shareBtn.addEventListener("click", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(shareMessage)}`, '_blank');
   });
