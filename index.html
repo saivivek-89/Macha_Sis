@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
-<title>Raja Udaya Venkata Bhaskar ♡ Pujitha — Wedding Invitation</title>
+<title>B. Nirmal Kumar ♡ S. Keerthana — Wedding Invitation</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;300;400&family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
@@ -170,8 +170,8 @@
   .hero-names {
   font-family: 'Josefin Sans', sans-serif;
   font-size: clamp(1.8rem, 6.5vw, 3.2rem);
-  font-weight: 700;        /* changed from 100 to 700 */
-  letter-spacing: 0.18em;  /* slightly tighter for bold */
+  font-weight: 700;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   line-height: 1.2;
 }
@@ -214,6 +214,26 @@
 .hero-names em::after {
   background: linear-gradient(90deg, #7b9fff, transparent);
 }
+
+  /* Date styled exactly like the names */
+  .hero-date {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: clamp(1rem, 3.5vw, 1.5rem);
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    margin-top: 18px;
+    background: linear-gradient(180deg,
+      #ffffff 0%, #dce9ff 25%, #7b9fff 55%, #c8d8ff 80%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 18px rgba(120,160,255,0.65))
+            drop-shadow(0 0 40px rgba(100,140,255,0.3));
+    text-align: center;
+  }
+
   .cute-line { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: #fff0c0; margin-top: 20px; font-style: italic; text-shadow: 0 0 8px rgba(0,0,0,0.5); background: rgba(0,0,0,0.4); display: inline-block; padding: 8px 24px; border-radius: 60px; backdrop-filter: blur(6px); border: 1px solid rgba(245,200,66,0.4); }
 
   .countdown-wrap { display: flex; gap: clamp(12px, 4vw, 24px); justify-content: center; margin-top: 38px; flex-wrap: wrap; }
@@ -260,9 +280,11 @@
 
   .invited-by { background: linear-gradient(135deg, rgba(0,0,0,0.6), rgba(30,20,50,0.7)); backdrop-filter: blur(10px); border-radius: 36px; padding: 32px 28px; margin-top: 30px; text-align: center; border: 1px solid rgba(245,200,66,0.5); }
   .invited-by h3 { font-family: 'Cinzel', serif; color: #ffdf99; font-size: 1.5rem; letter-spacing: 2px; margin-bottom: 20px; text-shadow: 0 0 8px rgba(245,200,66,0.6); }
-  .family-names { display: flex; justify-content: center; gap: 45px; flex-wrap: wrap; }
+  .family-names { display: flex; justify-content: center; gap: 45px; flex-wrap: wrap; flex-direction: column; align-items: center; }
   .family-member .role { font-size: 0.75rem; color: #ffd966; letter-spacing: 2px; text-transform: uppercase; font-weight: bold; margin-bottom: 5px; }
   .family-member .name { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: #fff5e0; font-weight: 600; text-shadow: 0 1px 2px black; }
+  .family-member.main-name .name { font-size: 2rem; color: #ffe98a; text-shadow: 0 0 15px rgba(245,200,66,0.6); letter-spacing: 1px; }
+  .family-member.main-name .role { font-size: 0.85rem; color: #fff0c0; }
 
   .contact-info { background: linear-gradient(135deg, rgba(0,0,0,0.55), rgba(40,25,70,0.7)); backdrop-filter: blur(10px); border-radius: 36px; padding: 28px; text-align: center; margin-top: 30px; border: 1px solid rgba(245,200,66,0.5); }
   .contact-info h4 { font-family: 'Cinzel', serif; color: #ffe0a3; font-size: 1.3rem; letter-spacing: 2px; margin-bottom: 18px; }
@@ -317,12 +339,12 @@
     <div class="hero-content">
       <p class="hero-eyebrow">You are cordially invited to celebrate</p>
       <h1 class="hero-names">
-        <span class="groom">Raja Udaya Venkata Bhaskar</span>
+        <span class="groom">B. Nirmal Kumar</span>
         <em>♡ weds ♡</em>
-        <span class="bride">Pujitha</span>
+        <span class="bride">S. Keerthana</span>
       </h1>
-      <div class="cute-line">💖 “Sealed with a kiss, blessed by the stars — our forever begins.” 💖</div>
-      <p class="hero-date" id="heroDate"></p>
+      <p class="hero-date" id="heroDate">Wednesday, 9th February 2027 · 7:00 PM Onwards</p>
+      <div class="cute-line">💖 “Together with hearts filled with joy, our forever begins.” 💖</div>
       <div class="ornament"><div class="ornament-diamond"></div></div>
       <div class="countdown-wrap" id="countdownArea">
         <div class="count-box"><span class="count-num" id="days">00</span><span class="count-label">Days</span></div>
@@ -377,19 +399,24 @@
   <!-- INVITED BY & CONTACT -->
   <div class="section reveal">
     <div class="invited-by">
-      <h3>✨ Invited by ✨</h3>
+      <h3>✨ With Best Compliments from ✨</h3>
       <div class="family-names">
-        <div class="family-member"><div class="role">Father</div><div class="name">Nemala Satyanarayana</div></div>
-        <div class="family-member"><div class="role">Mother</div><div class="name">Nemala Rama Sri</div></div>
-        <div class="family-member"><div class="role">Brother</div><div class="name">Nemala Vijaya Bhaskar</div></div>
+        <div class="family-member main-name">
+          <div class="role">Main Host</div>
+          <div class="name">Sai DiCaprio</div>
+        </div>
+        <div class="family-member">
+          <div class="role">Compliments</div>
+          <div class="name">Family & Friends</div>
+        </div>
       </div>
     </div>
     
     <div class="contact-info">
       <h4>📞 CONTACT US</h4>
       <div class="contact-numbers">
-        <span>📱 9490514055</span>
-        <span>📱 9490514054</span>
+        <span>📱 73389 74432</span>
+        <span>📱 90032 08262</span>
       </div>
     </div>
 
@@ -401,9 +428,9 @@
   </div>
 
   <footer>
-    <div class="f-names">Venkata Bhaskar ♡ Pujitha</div>
+    <div class="f-names">Nirmal Kumar ♡ Keerthana</div>
     <div class="ornament"><div class="ornament-diamond"></div></div>
-    <p id="footerDate"></p>
+    <p id="footerDate">RECEPTION: TUESDAY, 9TH FEBRUARY 2027 · 7:00 PM ONWARDS</p>
     <p>With love & gratitude</p>
   </footer>
 </div>
@@ -412,20 +439,17 @@
   // ========== DATA ==========
   const weddingData = {
     events: [
-      { name: "🌼 Haldi Ceremony", dateTime: "4th May 2026 (Monday) at Morning", emoji: "🌼✨" },
-      { name: "💍 Wedding Ceremony", dateTime: "6th May 2026 (Wednesday) Night at 10:35 PM", emoji: "💍🌙" }
+      { name: "🎉 Reception", dateTime: "Tuesday, 9 February 2027 · 7:00 p.m. onwards", emoji: "🥂🌙" },
+      { name: "💍 Wedding Ceremony", dateTime: "Wednesday, 10 February 2027 · 9:00 a.m. to 10:30 a.m.", emoji: "💍✨" }
     ],
     venues: [
-      { name: "🌼 Haldi Venue", desc: "Haldi Ceremony", address: "20B-4-19, Kothapet, Powerpet, Eluru, Andhra Pradesh 534002", lat: 16.716, lng: 81.107 },
-      { name: "💍 Wedding Venue", desc: "Wedding Ceremony & Dinner", address: "SRI SURYA CONVENTION A/C KALYANAMANDAPAM, Mavayyagari Thota, Tangellamudi, Eluru", lat: 16.711, lng: 81.103 }
+      { name: "📍 Wedding & Reception Venue", desc: "Siva Sakthi Thirumana Mandapam", address: "Irmpuliyur, Tambaram, Chennai – 600 045", lat: 12.9249, lng: 80.1000 }
     ]
   };
 
   // Set dates
-  const wDate = new Date(2026, 4, 11, 10, 0, 0);
-  const dateStr = wDate.toLocaleDateString("en-US", { weekday:"long", year:"numeric", month:"long", day:"numeric" });
-  document.getElementById("heroDate").innerHTML = "Wednesday, 6th May 2026 · Night 10:35 PM";
-  document.getElementById("footerDate").innerHTML = "WEDNESDAY, 6TH MAY 2026 · 10:35 PM";
+  document.getElementById("heroDate").innerHTML = "Wednesday, 10th February 2027 · 9:00 AM – 10:30 AM";
+  document.getElementById("footerDate").innerHTML = "RECEPTION: TUESDAY, 9TH FEBRUARY 2027 · 7:00 PM ONWARDS";
 
   // Render Events
   const eventsContainer = document.getElementById("eventsContainer");
@@ -450,9 +474,9 @@
     venuesContainer.appendChild(card);
   });
 
-  // Countdown
+  // Countdown (Primary: Reception - 9th Feb 2027 7:00 PM)
   function updateCountdown() {
-    const target = new Date(2026, 4, 6, 22, 35, 0).getTime();
+    const target = new Date(2027, 1, 9, 19, 0, 0).getTime();
     const diff = target - Date.now();
     if (diff < 0) { document.getElementById("countdownArea").innerHTML = '<div style="color:var(--gold-light);">✨ Celebration ongoing ✨</div>'; return; }
     document.getElementById("days").innerText = String(Math.floor(diff / 864e5)).padStart(2,'0');
@@ -549,7 +573,7 @@
   
   // ========== WHATSAPP SHARE ==========
   const shareBtn = document.getElementById("whatsappShareBtn");
-  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *Raja Udaya Venkata Bhaskar* & *Pujitha* on *Wednesday, 6th May 2026 at 10:35 PM*.\n\n📍 Venue: SRI SURYA CONVENTION A/C KALYANAMANDAPAM, Mavayyagari Thota, Tangellamudi, Eluru\n\nJoin us to celebrate love! 💕\n\nRSVP: 9490514055 / 9490514054`;
+  const shareMessage = `🎉 *Wedding Invitation* 🎉\n\nYou're invited to the wedding of *B. Nirmal Kumar* & *S. Keerthana*.\n\n🎉 *Reception:* Tuesday, 9th February 2027 at 7:00 PM onwards\n💍 *Wedding:* Wednesday, 10th February 2027 at 9:00 AM – 10:30 AM\n\n📍 Venue: Siva Sakthi Thirumana Mandapam, Irmpuliyur, Tambaram, Chennai – 600 045\n\nJoin us to celebrate love! 💕\n\nRSVP: 73389 74432 / 90032 08262`;
   shareBtn.addEventListener("click", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(shareMessage)}`, '_blank');
   });
